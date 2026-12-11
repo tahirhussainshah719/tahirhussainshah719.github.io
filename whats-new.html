@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new – KeyPawn</title>
+<meta name="description" content="Release notes and version history of the KeyPawn app.">
+<link rel="canonical" href="https://tahirhussainshah719.github.io/whats-new.html">
+<meta name="theme-color" content="#2e2399">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What's new – KeyPawn">
+<meta property="og:description" content="Release notes and version history of the KeyPawn app.">
+<meta property="og:url" content="https://tahirhussainshah719.github.io/whats-new.html">
+<meta property="og:image" content="https://tahirhussainshah719.github.io/assets/feature-graphic.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" width="34" height="34">KeyPawn</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="data-safety.html">Data summary</a><a href="security.html">How we protect data</a><a href="terms.html">Terms of use</a><a href="whats-new.html" aria-current="page">What's new</a><a href="faq.html">FAQ</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="read page-head"><h1>What's new</h1><p class="lead">Changes in each version of KeyPawn. Updates arrive through Google Play.</p></div>
+<div class="read">
+  <article class="release" id="v1.0.0">
+  <header><h2>Version 1.0.0</h2><span class="date">December 2026</span><span class="badge">First release</span></header>
+  <h3>New</h3><ul><li>Private password leak check with k-anonymity (only 5 hash characters are sent).</li><li>Email breach check through haveibeenpwned.com.</li><li>Password generator: random characters (8–64), passphrases (4–10 words) and PINs (4–12 digits), with a strength meter.</li><li>Encrypted vault (AES-256-GCM, Android Keystore) with search, favourites and status labels.</li><li>Authenticator for 2FA codes (TOTP): add by QR code, setup link or key; works offline.</li><li>Autofill in other apps and browsers, after fingerprint, face or PIN.</li><li>Password health: leaked, reused, weak and old passwords, with a score and breach-watch reminders.</li><li>Private QR codes to move a password to another device.</li><li>Encrypted backup export and import (PBKDF2, 600,000 rounds).</li><li>Optional app lock, screenshot protection and automatic clipboard clearing.</li><li>15 languages, light and dark mode, Material You colours on Android 12+.</li><li>Layouts for phones, tablets and foldables, in portrait and landscape.</li></ul>
+  
+  <h3>Privacy</h3><ul><li>Data and privacy summary before anything leaves your phone; ad consent for the EEA, UK and Switzerland.</li></ul>
+</article>
+  <p class="muted small">Found a problem or have an idea? Use <i>Feedback</i> in the app or write to <a href="mailto:tahirhussainshah719@gmail.com">tahirhussainshah719@gmail.com</a>.</p>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><b style="color:var(--text)">KeyPawn</b> &mdash; private password leak check, generator, encrypted vault and 2FA codes for Android.</p>
+      <p>Developer: Tahir Hussain Shah<br>Email: <a href="mailto:tahirhussainshah719@gmail.com">tahirhussainshah719@gmail.com</a><br>Phone: <a href="tel:+97430616683">+974 3061 6683</a></p>
+    </div>
+    <div>
+      <ul>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="data-safety.html">Data and privacy summary</a></li>
+        <li><a href="security.html">How we protect your data</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li><a href="whats-new.html">What's new</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.keypawn.app" rel="noopener">KeyPawn on Google Play</a></li>
+        <li><a href="app-ads.txt">app-ads.txt</a></li>
+      </ul>
+    </div>
+    <p class="fine">&copy; 2026 Tahir Hussain Shah. KeyPawn is an independent app. It is not affiliated with or endorsed by Have I Been Pwned or Google.
+    Google Play is a trademark of Google LLC. This website uses no cookies, no analytics and no third-party scripts.</p>
+  </div>
+</footer>
+<script>
+  // Small-screen menu. Nothing else runs on this site.
+  (function () {
+    var b = document.querySelector('.menu-btn'), n = document.getElementById('nav');
+    if (!b || !n) return;
+    b.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data and privacy summary – KeyPawn</title>
+<meta name="description" content="What data KeyPawn collects and shares (only the Google ads SDK data), what it never collects, and its security practices.">
+<link rel="canonical" href="https://tahirhussainshah719.github.io/data-safety.html">
+<meta name="theme-color" content="#2e2399">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Data and privacy summary – KeyPawn">
+<meta property="og:description" content="What data KeyPawn collects and shares (only the Google ads SDK data), what it never collects, and its security practices.">
+<meta property="og:url" content="https://tahirhussainshah719.github.io/data-safety.html">
+<meta property="og:image" content="https://tahirhussainshah719.github.io/assets/feature-graphic.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" width="34" height="34">KeyPawn</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="data-safety.html" aria-current="page">Data summary</a><a href="security.html">How we protect data</a><a href="terms.html">Terms of use</a><a href="whats-new.html">What's new</a><a href="faq.html">FAQ</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="read page-head"><h1>Data and privacy summary</h1><p class="lead">The short version of our privacy policy, in the same terms as the Data safety section on Google Play.</p><p class="meta">Last updated: 11 December 2026</p></div>
+<div class="read">
+  <div class="callout safe"><b>Your secrets never leave your phone.</b> Passwords, user names, notes, 2FA setup keys and QR codes are encrypted on the device. KeyPawn has no account and no servers that receive them.</div>
+
+  <h2>Data collected and shared</h2>
+  <p>All of this is collected by the <b>Google Mobile Ads SDK</b> (AdMob), which shows the ads that keep KeyPawn free. KeyPawn itself does not collect it.</p>
+  <div class="table-wrap"><table><thead><tr><th scope="col">Data type</th><th scope="col">Collected</th><th scope="col">Shared</th><th scope="col">Purpose</th><th scope="col">Optional?</th></tr></thead><tbody><tr><td><b>Approximate location</b><br><span class='small muted'>from the IP address</span></td><td><span class="tag yes">Yes</span></td><td><span class="tag yes">Yes</span></td><td>Advertising, analytics, fraud prevention</td><td>Required for ads</td></tr><tr><td><b>App interactions</b><br><span class='small muted'>app launches, taps, ad views</span></td><td><span class="tag yes">Yes</span></td><td><span class="tag yes">Yes</span></td><td>Advertising, analytics, fraud prevention</td><td>Required for ads</td></tr><tr><td><b>Diagnostics</b><br><span class='small muted'>launch time, hang rate, energy use</span></td><td><span class="tag yes">Yes</span></td><td><span class="tag yes">Yes</span></td><td>Advertising, analytics, fraud prevention</td><td>Required for ads</td></tr><tr><td><b>Device or other IDs</b><br><span class='small muted'>advertising ID, app set ID</span></td><td><span class="tag yes">Yes</span></td><td><span class="tag yes">Yes</span></td><td>Advertising, analytics, fraud prevention</td><td>Optional: reset or delete the advertising ID in Android settings</td></tr></tbody></table></div>
+
+  <h2>Data that is not collected</h2>
+  <div class="table-wrap"><table><thead><tr><th scope="col">Data</th><th scope="col">What happens instead</th></tr></thead><tbody><tr><td>Passwords, user names, websites, notes</td><td>Encrypted on your phone with AES-256-GCM. Never uploaded.</td></tr><tr><td>2FA accounts and setup keys</td><td>Encrypted on your phone. Codes are calculated offline.</td></tr><tr><td>Passwords you check</td><td>Only the first 5 characters of the SHA-1 hash are sent to Pwned Passwords. This cannot identify you or the password.</td></tr><tr><td>Email address</td><td>Not sent by the app. The Email screen opens haveibeenpwned.com in your browser.</td></tr><tr><td>Backups</td><td>Files you create and store yourself. Never sent to us.</td></tr><tr><td>Contacts, photos, files, location (GPS), messages, calendar, health, financial info</td><td>Not accessed. The app has no permission for them.</td></tr><tr><td>Analytics or crash reports to the developer</td><td>None. KeyPawn has no analytics SDK.</td></tr></tbody></table></div>
+
+  <h2>Security practices</h2>
+  <ul>
+    <li><b>Encrypted in transit:</b> yes. Every connection uses HTTPS; plain HTTP is blocked.</li>
+    <li><b>Encrypted at rest:</b> yes. The vault, 2FA accounts and QR codes use AES-256-GCM with a key in the Android Keystore.</li>
+    <li><b>Delete your data:</b> in the app, <i>Settings &rarr; Delete all data</i>, or uninstall. For ads data, reset or delete your advertising ID in Android settings.</li>
+    <li><b>No account:</b> there is nothing to sign up for and no account to delete.</li>
+    <li><b>Ads never on password screens:</b> leak check, generator, vault, 2FA, QR, lock and autofill screens show no ads.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>In the EEA, UK and Switzerland you choose about personalised ads before any ad loads. Change it in <i>Settings &rarr; Privacy &rarr; Ad privacy choices</i>.</li>
+    <li>The in-app summary (<i>Settings &rarr; Privacy &rarr; Data and privacy summary</i>) shows the same information as this page.</li>
+    <li>Automatic checks of saved passwords can be turned off in Settings.</li>
+  </ul>
+  <p>Full details: <a href="privacy.html">Privacy policy</a> &middot; <a href="security.html">How we protect your data</a></p>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><b style="color:var(--text)">KeyPawn</b> &mdash; private password leak check, generator, encrypted vault and 2FA codes for Android.</p>
+      <p>Developer: Tahir Hussain Shah<br>Email: <a href="mailto:tahirhussainshah719@gmail.com">tahirhussainshah719@gmail.com</a><br>Phone: <a href="tel:+97430616683">+974 3061 6683</a></p>
+    </div>
+    <div>
+      <ul>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="data-safety.html">Data and privacy summary</a></li>
+        <li><a href="security.html">How we protect your data</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li><a href="whats-new.html">What's new</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.keypawn.app" rel="noopener">KeyPawn on Google Play</a></li>
+        <li><a href="app-ads.txt">app-ads.txt</a></li>
+      </ul>
+    </div>
+    <p class="fine">&copy; 2026 Tahir Hussain Shah. KeyPawn is an independent app. It is not affiliated with or endorsed by Have I Been Pwned or Google.
+    Google Play is a trademark of Google LLC. This website uses no cookies, no analytics and no third-party scripts.</p>
+  </div>
+</footer>
+<script>
+  // Small-screen menu. Nothing else runs on this site.
+  (function () {
+    var b = document.querySelector('.menu-btn'), n = document.getElementById('nav');
+    if (!b || !n) return;
+    b.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
+</body>
+</html>
